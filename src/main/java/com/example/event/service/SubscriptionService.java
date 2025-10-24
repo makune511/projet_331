@@ -1,5 +1,4 @@
 package com.example.event.service;
-import com.chat.app.Exception.EntityAlreadyExistException;
 import com.example.event.dto.Subscription.SubscriptionRequest;
 import com.example.event.dto.Subscription.SubscriptionResponse;
 import com.example.event.model.*;
@@ -11,7 +10,7 @@ import com.example.event.utils.UtilSubscription;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
-import com.chat.app.Exception.EntityNotFoundException;
+import com.example.event.Exception.EntityNotFoundException;
 
 import java.time.LocalDateTime;
 import java.util.ArrayList;

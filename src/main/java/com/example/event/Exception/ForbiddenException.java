@@ -1,9 +1,11 @@
-package com.chat.app.Exception;
+package com.example.event.Exception;
 
 
 
 public class ForbiddenException extends RuntimeException {
-    public ForbiddenException() {
+    private static final long serialVersionUID = -6329170328605336062L;
+
+	public ForbiddenException() {
     }
 
     public ForbiddenException(String message) {

@@ -1,10 +1,9 @@
 package com.example.event.service;
 
-import com.chat.app.Exception.EntityNotFoundException;
+import com.example.event.Exception.EntityNotFoundException;
 import com.example.event.dto.image.ImageRequest;
 import com.example.event.model.Event;
 import com.example.event.model.ImageEvent;
-import com.example.event.model.Member;
 import com.example.event.repository.EventRepository;
 import com.example.event.repository.ImageRepository;
 import org.springframework.beans.factory.annotation.Autowired;

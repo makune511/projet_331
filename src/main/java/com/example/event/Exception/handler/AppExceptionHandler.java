@@ -1,7 +1,7 @@
-package com.chat.app.Exception.handler;
+package com.example.event.Exception.handler;
 
-import com.chat.app.Exception.*;
-import com.chat.app.dto.ErrorMessage;
+import com.example.event.Exception.*;
+import com.example.event.dto.ErrorMessage;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.ExceptionHandler;

@@ -3,11 +3,8 @@ package com.example.event.controller;
 import com.example.event.dto.image.ImageRequest;
 import com.example.event.service.ImageService;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.boot.autoconfigure.AutoConfigureAfter;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-
-import java.awt.*;
 
 @RestController
 @RequestMapping("/image")

@@ -1,10 +1,8 @@
-package com.example.event.model.dto.Visitor;
+package com.example.event.dto.Visitor;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
-
-import java.time.LocalDate;
 
 @NoArgsConstructor
 @AllArgsConstructor

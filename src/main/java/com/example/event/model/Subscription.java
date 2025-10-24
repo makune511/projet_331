@@ -1,6 +1,5 @@
 package com.example.event.model;
 
-import com.example.event.dto.category.TicketCategoryResponse;
 import com.fasterxml.jackson.annotation.JsonBackReference;
 import jakarta.persistence.*;
 import lombok.Data;

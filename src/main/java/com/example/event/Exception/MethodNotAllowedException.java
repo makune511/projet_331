@@ -1,7 +1,9 @@
-package com.chat.app.Exception;
+package com.example.event.Exception;
 
 public class MethodNotAllowedException extends  RuntimeException{
-    public MethodNotAllowedException() {
+    private static final long serialVersionUID = 3397345710670748976L;
+
+	public MethodNotAllowedException() {
     }
 
     public MethodNotAllowedException(String message) {

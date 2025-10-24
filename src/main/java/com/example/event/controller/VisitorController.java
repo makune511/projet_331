@@ -1,11 +1,10 @@
 package com.example.event.controller;
 
-import com.example.event.dto.Event.EventRequest;
 import com.example.event.service.VisitorService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import com.example.event.model.dto.Visitor.VisitorRequest;
+import com.example.event.dto.Visitor.VisitorRequest;
 @RestController
 @RequestMapping("/visitor")
 public class VisitorController {

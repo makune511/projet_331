@@ -1,5 +1,5 @@
 package com.example.event.service;
-import com.chat.app.Exception.EntityNotFoundException;
+import com.example.event.Exception.EntityNotFoundException;
 import com.example.event.dto.category.TicketCategoryRequest;
 import com.example.event.dto.category.TicketCategoryResponse;
 import com.example.event.model.Event;

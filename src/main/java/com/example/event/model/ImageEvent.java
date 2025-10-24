@@ -3,7 +3,6 @@ package com.example.event.model;
 import com.fasterxml.jackson.annotation.JsonBackReference;
 import jakarta.persistence.*;
 import lombok.Data;
-import org.hibernate.annotations.Cascade;
 
 @Entity
 @Data

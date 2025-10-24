@@ -1,13 +1,10 @@
 package com.example.event.service;
-import com.chat.app.Exception.EntityAlreadyExistException;
-import com.chat.app.Exception.EntityNotFoundException;
-import com.example.event.dto.Event.EventResponse;
+import com.example.event.Exception.EntityAlreadyExistException;
+import com.example.event.Exception.EntityNotFoundException;
 import com.example.event.dto.Organizer.OrganizerRequest;
 import com.example.event.dto.Organizer.OrganizerResponse;
-import com.example.event.model.Event;
 import com.example.event.model.Organizer;
 import com.example.event.repository.OrganizerRepository;
-import com.example.event.utils.UtilEvent;
 import com.example.event.utils.UtilOrganizer;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;

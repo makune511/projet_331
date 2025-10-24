@@ -1,11 +1,8 @@
 package com.example.event.controller;
 
-import com.example.event.dto.Event.EventRequest;
 import com.example.event.dto.member.MemberRequest;
 import com.example.event.service.MemberService;
-import jakarta.persistence.PostLoad;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.data.annotation.AccessType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 

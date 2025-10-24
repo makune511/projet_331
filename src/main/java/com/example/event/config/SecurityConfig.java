@@ -8,7 +8,6 @@ import org.springframework.context.annotation.Configuration;
 import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.dao.DaoAuthenticationProvider;
 import org.springframework.security.config.annotation.authentication.builders.AuthenticationManagerBuilder;
-import org.springframework.security.config.annotation.authentication.configuration.AuthenticationConfiguration;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
@@ -22,8 +21,9 @@ public class SecurityConfig {
     private final PasswordEncoder passwordEncoder;
 
     // Organizer Auth Provider
-    @Bean
-    public DaoAuthenticationProvider organizerAuthProvider() {
+    @SuppressWarnings("deprecation")
+	@Bean
+    DaoAuthenticationProvider organizerAuthProvider() {
         DaoAuthenticationProvider provider = new DaoAuthenticationProvider();
         provider.setUserDetailsService(organizerDetailService);
         provider.setPasswordEncoder(passwordEncoder);
@@ -31,8 +31,9 @@ public class SecurityConfig {
     }
 
     // Visitor Auth Provider
-    @Bean
-    public DaoAuthenticationProvider visitorAuthProvider() {
+    @SuppressWarnings("deprecation")
+	@Bean
+    DaoAuthenticationProvider visitorAuthProvider() {
         DaoAuthenticationProvider provider = new DaoAuthenticationProvider();
         provider.setUserDetailsService(visitorDetailService);
         provider.setPasswordEncoder(passwordEncoder);
@@ -41,7 +42,7 @@ public class SecurityConfig {
 
     // AuthenticationManager avec les deux providers
     @Bean
-    public AuthenticationManager authenticationManager(HttpSecurity http) throws Exception {
+    AuthenticationManager authenticationManager(HttpSecurity http) throws Exception {
         AuthenticationManagerBuilder auth = http.getSharedObject(AuthenticationManagerBuilder.class);
         auth.authenticationProvider(organizerAuthProvider());
         auth.authenticationProvider(visitorAuthProvider());
@@ -49,7 +50,7 @@ public class SecurityConfig {
     }
 
     @Bean
-    public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
+    SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
         http
                 .csrf(csrf -> csrf.disable())
                 .authorizeHttpRequests(auth -> auth

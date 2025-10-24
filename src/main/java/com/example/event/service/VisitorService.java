@@ -1,19 +1,15 @@
 package com.example.event.service;
-import com.chat.app.Exception.BadRequestException;
-import com.chat.app.Exception.EntityAlreadyExistException;
-import com.chat.app.Exception.EntityNotFoundException;
-import com.example.event.dto.Event.EventResponse;
+import com.example.event.Exception.EntityAlreadyExistException;
+import com.example.event.Exception.EntityNotFoundException;
 import com.example.event.dto.Visitor.VisitorResponse;
-import com.example.event.model.Event;
 import com.example.event.model.Visitor;
 import com.example.event.repository.VisitorRepository;
-import com.example.event.utils.UtilEvent;
 import com.example.event.utils.UtilVisitor;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
-import com.example.event.model.dto.Visitor.VisitorRequest;
+import com.example.event.dto.Visitor.VisitorRequest;
 
 import java.time.LocalDate;
 import java.util.ArrayList;

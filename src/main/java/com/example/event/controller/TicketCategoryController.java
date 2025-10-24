@@ -1,8 +1,6 @@
 package com.example.event.controller;
 
-import com.example.event.dto.Event.EventRequest;
 import com.example.event.dto.category.TicketCategoryRequest;
-import com.example.event.model.TicketCategory;
 import com.example.event.service.TicketCategoryService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;

@@ -1,8 +1,7 @@
 package com.example.event.service;
 
-import com.chat.app.Exception.EntityAlreadyExistException;
-import com.chat.app.Exception.EntityNotFoundException;
-import com.example.event.dto.Organizer.OrganizerResponse;
+import com.example.event.Exception.EntityAlreadyExistException;
+import com.example.event.Exception.EntityNotFoundException;
 import com.example.event.dto.member.MemberRequest;
 import com.example.event.dto.member.MemberResponse;
 import com.example.event.model.Member;
@@ -10,7 +9,6 @@ import com.example.event.model.Organizer;
 import com.example.event.repository.MemberRepository;
 import com.example.event.repository.OrganizerRepository;
 import com.example.event.utils.UtilMembre;
-import com.example.event.utils.UtilOrganizer;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;

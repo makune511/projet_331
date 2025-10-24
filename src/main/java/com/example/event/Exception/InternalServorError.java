@@ -1,7 +1,9 @@
-package com.chat.app.Exception;
+package com.example.event.Exception;
 
 public class InternalServorError extends RuntimeException {
-    public InternalServorError() {
+    private static final long serialVersionUID = -449934134715309038L;
+
+	public InternalServorError() {
     }
 
     public InternalServorError(String message) {

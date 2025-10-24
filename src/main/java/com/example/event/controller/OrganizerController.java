@@ -1,8 +1,6 @@
 package com.example.event.controller;
 
-import com.example.event.dto.Event.EventRequest;
 import com.example.event.dto.Organizer.OrganizerRequest;
-import com.example.event.model.Organizer;
 import com.example.event.service.OrganizerService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;

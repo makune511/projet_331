@@ -1,4 +1,4 @@
-package com.chat.app.dto;
+package com.example.event.dto;
 
 import lombok.*;
 import lombok.experimental.FieldDefaults;
